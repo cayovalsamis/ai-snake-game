@@ -36,8 +36,11 @@ func spawn_food():
 
 # Handles discrete input events. Only triggers on the initial key press.
 func _unhandled_input(event):
-	# We only care about action presses, not releases or other event types
-	if not event is InputEventAction:
+	# Godot passes raw InputEventKey objects here, not InputEventAction
+	if not event is InputEventKey:
+		return
+	# Ignore key releases to prevent double-movement or sliding
+	if not event.pressed:
 		return
 		
 	var direction := Vector2i.ZERO
