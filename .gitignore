@@ -2,3 +2,10 @@
 .godot/
 /android/
 .aider*
+
+# Python RL trainer (rl/)
+rl/.venv/
+rl/checkpoints/
+rl/history/
+__pycache__/
+*.pyc

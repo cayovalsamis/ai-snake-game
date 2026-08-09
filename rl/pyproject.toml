@@ -1,0 +1,17 @@
+[project]
+name = "snake-rl"
+version = "0.1.0"
+description = "DQN reinforcement learning agent for the Godot snake game"
+readme = "README.md"
+authors = [
+    { name = "Cayo Valsamis", email = "cayovalsamis@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "torch>=2.13.0",
+]
+
+[tool.uv]
+package = false

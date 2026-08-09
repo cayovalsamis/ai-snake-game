@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://laxvgu1g3jba" path="res://scripts/game.gd" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://dwjgaivg4mwkt" path="res://images/arrow.png" id="2_yqjtg"]
 [ext_resource type="Texture2D" uid="uid://btg1f5d54mepc" path="res://images/red_square.png" id="3_lnu2h"]
+[ext_resource type="Script" path="res://scripts/rl_bridge.gd" id="4_rlbridge"]
 
 [node name="Game" type="Node2D" unique_id=703114103]
 script = ExtResource("1_uwrxv")
@@ -18,3 +19,6 @@ texture = ExtResource("2_yqjtg")
 texture = ExtResource("3_lnu2h")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1628032123]
+
+[node name="RLBridge" type="Node" parent="."]
+script = ExtResource("4_rlbridge")
